@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1765369148 source:c:\users\msi gf63\documents\tel-u\semester 3\struktur data\praktek\tugas pendahuluan modul 12\sistem_inventaris_gudang\main.cpp
+	<iostream>
+	"Inventaris.h"
+
+1765368755 c:\users\msi gf63\documents\tel-u\semester 3\struktur data\praktek\tugas pendahuluan modul 12\sistem_inventaris_gudang\inventaris.h
+	<iostream>
+
+1765369116 source:c:\users\msi gf63\documents\tel-u\semester 3\struktur data\praktek\tugas pendahuluan modul 12\sistem_inventaris_gudang\inventaris.cpp
+	"Inventaris.h"
+	<iomanip>
+
